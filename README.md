@@ -6,7 +6,7 @@ A media player for Windows that plays pretty much anything, because the VLC engi
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPlayer/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkaplayer.php)
 
-Current version: **2.5.2 "Flat White"**
+Current version: **2.6 "Galão"**
 
 ## What it does
 
@@ -33,6 +33,7 @@ Current version: **2.5.2 "Flat White"**
 - Internet radio: your own list of stations, plus a search through tens of thousands of stations on [radio-browser.info](https://www.radio-browser.info) by name, genre or country.
 - TV channels: search free channels by name, country or category ([iptv-org](https://github.com/iptv-org/iptv)), or open any stream link - including channels from a satellite or cable box. Channel lists (`.m3u`) keep their names, and teletext is there when the channel carries it.
 - Podcasts: paste a podcast's RSS link and play its episodes.
+- While a station plays, a radio panel shows the station and the song playing now, with its cover.
 - Record internet radio to MP3 with one click - a new file for every song, named after the artist and title the station sends.
 
 **Lyrics**
@@ -51,54 +52,69 @@ Current version: **2.5.2 "Flat White"**
 - Global media keys and buttons on the taskbar thumbnail.
 - Discord Rich Presence, with an option to hide the track title.
 - Only one copy runs at a time, so it can be driven from the command line (see below).
-- Portable mode: put an empty `portable.txt` next to `OrkaPlayer.exe` and the settings stay on the drive.
-- Window languages (experimental): Polish, German, Spanish, French, Italian, Portuguese and Ukrainian, or make your own. English is the default.
-- Updates: OrkaPlayer can check for a new version, download the installer from this GitHub page and check its SHA-256 before running it.
+- Portable version: a zip without a setup, with the settings kept next to the program (see below).
+- Windows in 8 languages: English, Polish, German, Spanish, French, Italian, Portuguese and Ukrainian - Windows language by default - or make your own.
+- Updates: OrkaPlayer can check for a new version, download the installer from this GitHub page, check its SHA-256 and install it quietly in the background with your earlier choices.
 
 ## Screenshots
 
 | | |
 |---|---|
+| ![Radio panel](screenshots/radio-panel.png) | ![Tools menu](screenshots/tools-menu-2.6.png) |
+| The radio panel: the station, the song and its cover | The shorter Tools menu in 2.6 |
 | ![Spectrogram](screenshots/spectrogram.png) | ![Mirrored bars](screenshots/mirror.png) |
 | The spectrogram | Mirrored bars |
 | ![A film](screenshots/video.png) | ![Picture](screenshots/picture.png) |
 | A film | Brightness, contrast, saturation, hue and gamma |
 | ![Sound Effects](screenshots/sound-effects.png) | ![File Info](screenshots/file-info.png) |
 | Sound effects | File info (Ctrl+I) |
-| ![Language Editor](screenshots/language-editor.png) | ![Settings](screenshots/settings-2.5.1.png) |
+| ![Language Editor](screenshots/language-editor.png) | ![Settings](screenshots/settings-2.6.png) |
 | The language editor (2.5.1) | Settings |
-| ![Podcasts](screenshots/podcasts.png) | ![Find TV Channels](screenshots/find-tv.png) |
-| Podcasts | Finding TV channels |
-| ![Edit Tags](screenshots/edit-tags.png) | ![Playlist menu](screenshots/playlist-menu.png) |
-| Editing tags | Play Next, Add to Queue and Edit Tags right in the playlist |
-| ![Spectrum](screenshots/spectrum-switch.png) | ![Tools menu](screenshots/tools-menu-2.4.png) |
-| The spectrum, one of four visualisations | The Tools menu in 2.4 |
-| ![Sync Lyrics](screenshots/sync-lyrics.png) | ![Mini player](screenshots/mini-player.png) |
-| Syncing your own lyrics | The mini player |
-| ![Find Stations](screenshots/find-stations.png) | ![TV from a link](screenshots/tv-stream.png) |
-| Finding radio stations | TV from a link |
-| ![Karaoke](screenshots/karaoke.png) | ![Playlist Manager](screenshots/03-playlist-manager.png) |
-| Karaoke mode | Playlist Manager with the cover and track details |
-| ![Lyrics in the window](screenshots/01-lyrics.png) | ![Problem report](screenshots/09-problem-report.png) |
-| Lyrics in the window | When something breaks, you see the whole report before it goes |
+| ![Find TV Channels](screenshots/find-tv.png) | ![TV from a link](screenshots/tv-stream.png) |
+| Finding TV channels | TV from a link |
+| ![Playlist menu](screenshots/playlist-menu.png) | ![Podcasts](screenshots/podcasts.png) |
+| Play Next, Add to Queue and Edit Tags right in the playlist | Podcasts |
+| ![Spectrum](screenshots/spectrum-switch.png) | ![Mini player](screenshots/mini-player.png) |
+| The spectrum, one of four visualisations | The mini player |
+| ![Sync Lyrics](screenshots/sync-lyrics.png) | ![Edit Tags](screenshots/edit-tags.png) |
+| Syncing your own lyrics | Editing tags |
+| ![Find Stations](screenshots/find-stations.png) | ![Karaoke](screenshots/karaoke.png) |
+| Finding radio stations | Karaoke mode |
+| ![Playlist Manager](screenshots/03-playlist-manager.png) | ![Lyrics in the window](screenshots/01-lyrics.png) |
+| Playlist Manager with the cover and track details | Lyrics in the window |
+| ![Problem report](screenshots/09-problem-report.png) | |
+| When something breaks, you see the whole report before it goes | |
 
 ## Installing
 
-1. Download `OrkaPlayer-2.5.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+1. Download `OrkaPlayer-2.6-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
-3. **Express** installs everything. **Custom** lets you leave out parts you do not need: video playback (with subtitles and teletext), internet radio and streams, links to web pages, taskbar buttons, Discord, Save Audio and audio CDs. Leaving all of them out gives a lean player for music files. Window languages are only in Custom and are not ticked by default.
+3. **Express** installs everything. **Custom** lets you leave out parts you do not need: video playback (with subtitles and teletext), internet radio and streams, links to web pages, taskbar buttons, Discord, Save Audio, audio CDs, Mini Player and window languages. Leaving all of them out gives a lean player for music files.
 
 **Requirements:** Windows 7 SP1 or newer, 64-bit, and .NET Framework 4.7.2 or newer. Windows 10 and 11 already have it. If it is missing, Setup says so and points to the download.
 
 **Quiet install** (for scripts):
 
 ```
-OrkaPlayer-2.5.2-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
+OrkaPlayer-2.6-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
 ```
 
 `/assoc=no` leaves file associations alone, `/updates=no` turns off the update check, and `/ALLUSERS` installs for everyone on the computer.
 
 Without these switches, an update keeps what is set now.
+
+### Portable version (no setup)
+
+1. Download `OrkaPlayer-2.6-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
+3. Run `OrkaPlayer.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
+
+Settings, playlists and the log are kept in the `Data` folder next to `OrkaPlayer.exe`, so the whole program goes wherever the folder goes. Nothing goes to AppData.
+
+- **Updating:** when OrkaPlayer finds a new version, **Download the Zip** opens the Releases page. Unpack the new zip over the old folder and replace the files - `Data` stays, and so do your settings.
+- **Moving from the installed version:** copy everything from `%APPDATA%\OrkaPlayer` into `Data`.
+- **Settings in AppData after all:** delete `portable.txt`, and OrkaPlayer works like the installed version.
+- Opening files from Explorer: **Settings > System > Add File Associations** adds OrkaPlayer to the Open With menu.
 
 ## Keyboard
 
@@ -153,6 +169,16 @@ Nothing goes online without a reason, and each of these can be turned off in Set
 - **Update check:** each time OrkaPlayer starts, it reads a small version file from the website in the background. Nothing is downloaded until you say so. *Settings > Online*
 - **Problem reports:** sent only when you click **Send Report**. Paths and your Windows user name are removed, and you can read every line first. *Settings > Online*
 - **Discord:** talks only to the Discord app on your own computer. *Settings > Online*
+
+## Changes in 2.6 "Galão"
+
+- Window languages are no longer experimental: Express installs them, and OrkaPlayer starts in the language of Windows.
+- Updates started from OrkaPlayer install quietly in the background with your earlier choices, and OrkaPlayer starts again by itself.
+- A radio panel: the station, the song playing now and its cover. The radio no longer ends up in your playlist.
+- A shorter Tools menu: parts you did not install are gone from it, and Mini Player is now a part you can leave out in Setup.
+- Up time with seconds, a new log window, and File Info and the problem report preview in plain black on white.
+- Fixed: crossfade and bass boost were quieter, a song after a crossfade could stay silent, and the window could freeze when there was no taskbar.
+- VLC 3.0.24.
 
 ## Changes in 2.5.2 "Flat White"
 
@@ -211,7 +237,7 @@ Older versions are on the [Releases](https://github.com/cyz-yt/OrkaPlayer/releas
 ## Built with
 
 - VB.NET and Windows Forms on .NET Framework 4.7.2
-- [LibVLCSharp](https://github.com/videolan/libvlcsharp) 3.10.1 and libVLC 3.0.23 from [VideoLAN](https://www.videolan.org/) (LGPL 2.1)
+- [LibVLCSharp](https://github.com/videolan/libvlcsharp) 3.10.1 and libVLC 3.0.24 from [VideoLAN](https://www.videolan.org/) (LGPL 2.1)
 - [Newtonsoft.Json](https://www.newtonsoft.com/json), [DiscordRichPresence](https://github.com/Lachee/discord-rpc-csharp), Windows API Code Pack
 - Lyrics from [LRCLIB](https://lrclib.net), radio stations from [radio-browser.info](https://www.radio-browser.info), TV channels from [iptv-org](https://github.com/iptv-org/iptv)
 
