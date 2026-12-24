@@ -234,6 +234,10 @@ A bugfix release for 2.4.
 
 Older versions are on the [Releases](https://github.com/cyz-yt/OrkaPlayer/releases) page.
 
+## Privacy
+
+OrkaPlayer has no account, no ads and no tracking. What it sends online, why, and how to switch each thing off is in [PRIVACY.md](PRIVACY.md).
+
 ## Built with
 
 - VB.NET and Windows Forms on .NET Framework 4.7.2
