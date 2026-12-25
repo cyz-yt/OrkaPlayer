@@ -6,7 +6,7 @@ A media player for Windows that plays pretty much anything, because the VLC engi
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPlayer/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkaplayer.php)
 
-Current version: **2.6.1 "Galão"**
+Current version: **2.6.2 "Galão"**
 
 ## What it does
 
@@ -87,7 +87,7 @@ Current version: **2.6.1 "Galão"**
 
 ## Installing
 
-1. Download `OrkaPlayer-2.6.1-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+1. Download `OrkaPlayer-2.6.2-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. **Express** installs everything. **Custom** lets you leave out parts you do not need: video playback (with subtitles and teletext), internet radio and streams, links to web pages, taskbar buttons, Discord, Save Audio, audio CDs, Mini Player and window languages. Leaving all of them out gives a lean player for music files.
 
@@ -96,7 +96,7 @@ Current version: **2.6.1 "Galão"**
 **Quiet install** (for scripts):
 
 ```
-OrkaPlayer-2.6.1-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
+OrkaPlayer-2.6.2-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
 ```
 
 `/assoc=no` leaves file associations alone, `/updates=no` turns off the update check, and `/ALLUSERS` installs for everyone on the computer.
@@ -105,7 +105,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaPlayer-2.6.1-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+1. Download `OrkaPlayer-2.6.2-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaPlayer.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
