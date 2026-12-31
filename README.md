@@ -6,7 +6,7 @@ A media player for Windows that plays pretty much anything, because the VLC engi
 
 **[Download the latest version](https://github.com/cyz-yt/OrkaPlayer/releases/latest)** · [Website](https://cyzs-retroweb.rf.gd/orkaplayer.php)
 
-Current version: **2.6.4 "Galão"**
+Current version: **2.7 "Hazelnut"**
 
 ## What it does
 
@@ -34,6 +34,7 @@ Current version: **2.6.4 "Galão"**
 - TV channels: search free channels by name, country or category ([iptv-org](https://github.com/iptv-org/iptv)), or open any stream link - including channels from a satellite or cable box. Channel lists (`.m3u`) keep their names, and teletext is there when the channel carries it.
 - Podcasts: paste a podcast's RSS link and play its episodes.
 - While a station plays, a radio panel shows the station and the song playing now, with its cover.
+- What Was Playing (Ctrl+H): missed the name of a song? A list of what the stations you listened to were playing, with the time and the station. Copy a title or find it on YouTube.
 - Record internet radio to MP3 with one click - a new file for every song, named after the artist and title the station sends.
 
 **Lyrics**
@@ -60,8 +61,10 @@ Current version: **2.6.4 "Galão"**
 
 | | |
 |---|---|
-| ![Radio panel](screenshots/radio-panel.png) | ![Tools menu](screenshots/tools-menu-2.6.png) |
-| The radio panel: the station, the song and its cover | The shorter Tools menu in 2.6 |
+| ![What Was Playing](screenshots/what-was-playing.png) | ![Radio](screenshots/radio-window.png) |
+| What Was Playing (Ctrl+H) - new in 2.7 | Your radio stations |
+| ![Radio panel](screenshots/radio-panel.png) | ![Tools menu](screenshots/tools-menu-2.7.png) |
+| The radio panel: the station, the song and its cover | The Tools menu |
 | ![Spectrogram](screenshots/spectrogram.png) | ![Mirrored bars](screenshots/mirror.png) |
 | The spectrogram | Mirrored bars |
 | ![A film](screenshots/video.png) | ![Picture](screenshots/picture.png) |
@@ -87,7 +90,7 @@ Current version: **2.6.4 "Galão"**
 
 ## Installing
 
-1. Download `OrkaPlayer-2.6.4-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+1. Download `OrkaPlayer-2.7-setup.exe` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
 2. Run it. Windows may show "Windows protected your PC", because the installer is not code-signed. Click **More info**, then **Run anyway**.
 3. **Express** installs everything. **Custom** lets you leave out parts you do not need: video playback (with subtitles and teletext), internet radio and streams, links to web pages, taskbar buttons, Discord, Save Audio, audio CDs, Mini Player and window languages. Leaving all of them out gives a lean player for music files.
 
@@ -96,7 +99,7 @@ Current version: **2.6.4 "Galão"**
 **Quiet install** (for scripts):
 
 ```
-OrkaPlayer-2.6.4-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
+OrkaPlayer-2.7-setup.exe /SILENT /CURRENTUSER /assoc=no /updates=no
 ```
 
 `/assoc=no` leaves file associations alone, `/updates=no` turns off the update check, and `/ALLUSERS` installs for everyone on the computer.
@@ -105,7 +108,7 @@ Without these switches, an update keeps what is set now.
 
 ### Portable version (no setup)
 
-1. Download `OrkaPlayer-2.6.4-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
+1. Download `OrkaPlayer-2.7-portable.zip` from [Releases](https://github.com/cyz-yt/OrkaPlayer/releases/latest).
 2. Unpack it anywhere - a folder on your disk or a pendrive (right click > **Extract All**).
 3. Run `OrkaPlayer.exe`. Windows may warn about it the same way as about the installer: **More info**, then **Run anyway**.
 
@@ -135,6 +138,7 @@ Settings, playlists and the log are kept in the `Data` folder next to `OrkaPlaye
 | E, Shift+E | Next or previous frame |
 | Ctrl+E | Equalizer |
 | Ctrl+R | Radio |
+| Ctrl+H | What Was Playing |
 | Ctrl+U | Open a network stream |
 | F, Esc | Full screen for videos, and back |
 
@@ -166,9 +170,15 @@ Nothing goes online without a reason, and each of these can be turned off in Set
 - **Station search:** only what you type in Find Stations goes to radio-browser.info. *Settings > Online*
 - **TV channel search:** the channel list is downloaded from iptv-org (github.io) at most once a day, and the search runs on your computer. *Settings > Online, the same switch as the station search*
 - **Podcasts:** only the RSS link you add is asked, and only when you open that podcast.
+- **What Was Playing:** the list of songs stays on your computer. Only **Find on YouTube** opens your browser with the title you picked. *The tick box in that window*
 - **Update check:** each time OrkaPlayer starts, it reads a small version file from the website in the background. Nothing is downloaded until you say so. *Settings > Online*
 - **Problem reports:** sent only when you click **Send Report**. Paths and your Windows user name are removed, and you can read every line first. *Settings > Online*
 - **Discord:** talks only to the Discord app on your own computer. *Settings > Online*
+
+## Changes in 2.7 "Hazelnut"
+
+- What Was Playing (Ctrl+H): songs from the radio stations you listened to, with the time and the station.
+- After a quiet update the window comes to the front, and the news is a line in its corner instead of a Windows notification.
 
 ## Changes in 2.6 "Galão"
 
@@ -251,4 +261,4 @@ OrkaPlayer has no account, no ads and no tracking. What it sends online, why, an
 - [OrkaPaint](https://github.com/cyz-yt/OrkaPaint): a drawing program for Windows - a bit more than plain Paint, with layers, selections and effects.
 - [OrkaLinux](https://github.com/cyz-yt/OrkaLinux): a Linux distribution built on Debian 13 with KDE Plasma 6.
 - [cyz's ISO Creator](https://github.com/cyz-yt/cyzs-ISO-Creator): makes an ISO file from a folder - for getting documents into a virtual machine without VMware Tools.
-- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files and folders to another computer on the same network - you type a 4-digit code and that's it. Encrypted, and nothing goes through the internet.
+- [cyz's LAN Drop](https://github.com/cyz-yt/cyzs-LAN-Drop): sends files, folders and text to another computer on the same network with a 4-digit code, or to a phone with a QR code. Nothing goes through the internet.

@@ -1,6 +1,6 @@
 # OrkaPlayer privacy policy
 
-Last updated: 24 December 2026
+Last updated: 1 January 2027
 
 OrkaPlayer is a media player made by one person, cyz-yt. It has no account, no ads and no tracking, and I don't collect anything about you to sell or to look at. But a few features do talk to the internet, so here is exactly what goes where, and how to switch each one off.
 
@@ -10,9 +10,10 @@ Everything OrkaPlayer keeps is in `%APPDATA%\OrkaPlayer` (or in the `Data` folde
 
 - your settings, playlists, radio stations and equalizer presets,
 - lyrics found online, so a song is never looked up twice,
+- the list in What Was Playing: up to about a thousand songs from the radio stations you listened to, with the time and the station,
 - a log of what the program did, used for finding problems.
 
-None of this is sent anywhere by itself. To delete it, uninstall OrkaPlayer and answer **Yes** when it asks about removing the settings, or just delete that folder.
+None of this is sent anywhere by itself. The list of songs can be emptied with **Clear List** in What Was Playing (Ctrl+H), and switched off with the tick box **Write down songs from the radio** in the same window. To delete it, uninstall OrkaPlayer and answer **Yes** when it asks about removing the settings, or just delete that folder.
 
 ## What goes online, and why
 
@@ -21,6 +22,8 @@ None of this is sent anywhere by itself. To delete it, uninstall OrkaPlayer and 
 **Radio station search (radio-browser.info).** When you search for a station, your search words (name, genre or country) go to [radio-browser.info](https://www.radio-browser.info). OrkaPlayer also asks its servers for their list, so it can pick one that works.
 
 **Radio covers (Apple iTunes Search).** While a station plays, the radio panel looks up a cover for the song it is playing. The artist and title the station sends go to the iTunes Search API.
+
+**Find on YouTube.** In What Was Playing, this button opens a YouTube search for the song you picked in your own browser. Nothing goes to YouTube until you click it.
 
 **TV channels (iptv-org).** Find TV Channels downloads the public channel list from [iptv-org](https://github.com/iptv-org/iptv) on GitHub. Your search stays on your computer - the list is searched locally.
 
@@ -50,7 +53,7 @@ Don't want to be asked? Settings > Online > **Ask to send a report when somethin
 
 ## Other services
 
-The services above (LRCLIB, radio-browser.info, Apple, iptv-org on GitHub, Discord, GitHub and my website host) have their own privacy policies, and what they do with a request is up to them. OrkaPlayer only sends them what is listed here.
+The services above (LRCLIB, radio-browser.info, Apple, YouTube, iptv-org on GitHub, Discord, GitHub and my website host) have their own privacy policies, and what they do with a request is up to them. OrkaPlayer only sends them what is listed here.
 
 ## Children
 
